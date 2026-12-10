@@ -79,7 +79,7 @@ jobs:
       # OSV Scanner v2 requires the scan subcommand. Keep OSV bounded to direct
       # lockfile entries; pip-audit and Trivy cover transitive Python packages.
       - name: Run OSV scanner
-        uses: google/osv-scanner-action/osv-scanner-action@v2.3.8
+        uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
         with:
           scan-args: |-
             scan source --lockfile=apps/api/requirements.txt --no-resolve
